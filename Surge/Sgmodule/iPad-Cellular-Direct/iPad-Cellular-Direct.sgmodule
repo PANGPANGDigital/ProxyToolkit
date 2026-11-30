@@ -1,6 +1,7 @@
-#!name=iPad 蜂窝网络直连
+#!name=iPad 蜂窝网络直连（境外卡）
 #!desc=仅在 iPad 当前使用蜂窝网络时将匹配流量直连，并切换为防污染 DNS
 #!system=ios
+#!category = ✏️
 
 [Rule]
 SUBNET,TYPE:CELLULAR,DIRECT
