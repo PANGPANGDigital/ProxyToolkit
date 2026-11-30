@@ -1,7 +1,6 @@
 #!name=NeteaseAds.Unblock
 #!desc=由 ddgksf2013 的 NeteaseAds.conf 转换；需启用 Surge MITM 并信任证书。
-
-# Bundled script snapshot from ddgksf2013/Rewrite; script-path points to this repository.
+#!category = ✏️
 
 [MITM]
 hostname = %APPEND% interface*.music.163.com
