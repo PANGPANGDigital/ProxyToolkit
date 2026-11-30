@@ -3,6 +3,7 @@
 #!arguments=屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:false,字幕翻译语言:off,启用调试模式:false
 #!arguments-desc=- 按钮参数：[true, false]；翻译语言填写 Google Translate 语言代码，off 表示关闭\n- 启用调试模式后输出更多日志
 #!system=ios
+#!category = ✏️
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com), (PROTOCOL,UDP)),REJECT-NO-DROP
