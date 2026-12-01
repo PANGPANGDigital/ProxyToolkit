@@ -1,9 +1,13 @@
 #!name=iPad 蜂窝网络直连（境外卡）
-#!desc=仅在 iPad 当前使用蜂窝网络时将匹配流量直连，并切换为防污染 DNS
+#!desc=仅在 iPad 当前使用蜂窝网络时将匹配流量直连，并切换为防污染 DNS（支持通过参数放行内网穿透流量）
 #!system=ios
 #!category = ✏️
+#!arguments=HomeIP1:192.0.2.1/32,HomeIP2:192.0.2.2/32,PontePolicy:DIRECT
+#!arguments-desc=HomeIP1 / HomeIP2: 蜂窝网络下需穿透回家的内网设备（CIDR 格式，如 192.168.1.2/32）\nPontePolicy: 对应的 Surge Ponte（如 DEVICE:MyMac）或 WireGuard 策略，不需要穿透时保持 DIRECT
 
 [Rule]
+AND,((IP-CIDR,{{{HomeIP1}}},no-resolve),(SUBNET,TYPE:CELLULAR)),{{{PontePolicy}}}
+AND,((IP-CIDR,{{{HomeIP2}}},no-resolve),(SUBNET,TYPE:CELLULAR)),{{{PontePolicy}}}
 SUBNET,TYPE:CELLULAR,DIRECT
 
 [SSID Setting]

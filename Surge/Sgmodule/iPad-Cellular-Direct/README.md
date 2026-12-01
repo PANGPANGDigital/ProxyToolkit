@@ -14,9 +14,16 @@ https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Sgmodu
 
 Surge 官方资料说明：已安装模块可在 iOS 设备间通过 iCloud 同步，但模块的启用状态不会同步到其他设备。因此，同步后模块可能出现在其他设备上；**请勿在插有内地运营商 SIM 卡的设备上启用本模块**，否则蜂窝直连查询 `1.1.1.1` / `8.8.8.8` / 海外 DoH 会超时或遭到污染。
 
+## 参数配置（可选）
+
+如果需要在蜂窝网络下同时通过 Surge Ponte / WireGuard 访问家里的内网设备（如 NAS），可在安装或启用模块后点击模块参数填写：
+
+- `HomeIP1` / `HomeIP2`：蜂窝网络下仍需穿透访问的内网 IP（CIDR 格式，例如 `192.168.1.2/32`）。
+- `PontePolicy`：目标穿透策略（例如 `DEVICE:MyMac` 或 WireGuard 策略名）；不需要穿透时保持默认 `DIRECT` 即可。
+
 ## 行为说明
 
-- `[Rule]`：`SUBNET,TYPE:CELLULAR,DIRECT` 在当前为蜂窝网络时将所有命中流量设为 `DIRECT`。
+- `[Rule]`：先在蜂窝网络下优先将匹配 `HomeIP1` / `HomeIP2` 的流量转发至 `PontePolicy`，再通过 `SUBNET,TYPE:CELLULAR,DIRECT` 将其余蜂窝流量设为 `DIRECT`。
 - `[SSID Setting]`：`TYPE:CELLULAR dns-server=system,1.1.1.1,8.8.8.8 encrypted-dns-server=https://cloudflare-dns.com/dns-query,https://dns.google/dns-query` 在蜂窝网络下临时替代主配置的 `dns-server` / `encrypted-dns-server`，防止国内明文 DNS 污染 Telegram、APNs 等海外域名。
 - 连接 Wi-Fi 时，`TYPE:CELLULAR` 条件不匹配，所有规则与 DNS 自动恢复为主配置设置。
 
