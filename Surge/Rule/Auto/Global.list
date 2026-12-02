@@ -2,8 +2,8 @@
 # SOURCE: MetaCubeX/meta-rules-dat@meta (geo/geosite/geolocation-!cn.list)
 # REPO: https://github.com/PANGPANGDigital/ProxyToolkit/tree/main/Surge/Rule/Auto
 # DOMAIN: 776
-# DOMAIN-SUFFIX: 26474
-# TOTAL: 27250
+# DOMAIN-SUFFIX: 26475
+# TOTAL: 27251
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -2124,6 +2124,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at
