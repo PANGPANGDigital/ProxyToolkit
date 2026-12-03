@@ -1,3 +1,4 @@
-# ProxyToolkit
-
-**本项目完全基于AI编写**
+<div align="center">
+  <h1>ProxyToolkit</h1>
+  **<strong>collect resources related to proxy tools</strong>**
+</div>
