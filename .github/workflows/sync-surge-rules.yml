@@ -2,9 +2,8 @@ name: Sync Surge Rules from MetaCubeX
 
 on:
   schedule:
-    # 每天 UTC 03:23、10:18（北京时间 11:23、18:18）自动同步
+    # 每天 UTC 03:23（北京时间 11:23）自动同步一次
     - cron: "23 3 * * *"
-    - cron: "18 10 * * *"
   workflow_dispatch:
 
 permissions:

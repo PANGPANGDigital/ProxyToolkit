@@ -62,5 +62,5 @@ FINAL,漏网之鱼
 
 ## 自动同步说明
 
-- **工作流**：`.github/workflows/sync-surge-rules.yml`（每日 UTC `03:23` / `10:18`，即北京时间 `11:23` / `18:18` 自动执行，亦可在 GitHub Actions 页面手动触发 `workflow_dispatch`）。
+- **工作流**：`.github/workflows/sync-surge-rules.yml`（每日 UTC `03:23` / 北京时间 `11:23` 自动执行一次，亦可在 GitHub Actions 页面手动触发 `workflow_dispatch`）。
 - **转换脚本**：`.github/scripts/sync_surge_rules.py`（拉取失败、返回 HTML 错误页或语法校验不通过时会中止写入，保留原有可用规则）。
