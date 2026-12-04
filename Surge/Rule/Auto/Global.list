@@ -2,8 +2,8 @@
 # SOURCE: MetaCubeX/meta-rules-dat@meta (geo/geosite/geolocation-!cn.list)
 # REPO: https://github.com/PANGPANGDigital/ProxyToolkit/tree/main/Surge/Rule/Auto
 # DOMAIN: 772
-# DOMAIN-SUFFIX: 26475
-# TOTAL: 27247
+# DOMAIN-SUFFIX: 26478
+# TOTAL: 27250
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -18747,6 +18747,7 @@ DOMAIN-SUFFIX,paysitesreviews.net
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
 DOMAIN-SUFFIX,payypal.com
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,pbabes.com
 DOMAIN-SUFFIX,pbjar1205.pro
 DOMAIN-SUFFIX,pbs.org
@@ -24415,6 +24416,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,victimsofcommunism.org
 DOMAIN-SUFFIX,vid.me
 DOMAIN-SUFFIX,vidble.com
@@ -26657,6 +26659,7 @@ DOMAIN-SUFFIX,yazhouse8.com
 DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ydb.tech
 DOMAIN-SUFFIX,ydn.com.tw

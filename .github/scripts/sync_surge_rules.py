@@ -43,6 +43,7 @@ RULE_SPECS: tuple[RuleSpec, ...] = (
     RuleSpec(name="PayPal", geosites=("paypal",)),
     RuleSpec(name="Telegram", geosites=("telegram",), geoips=("telegram",)),
     RuleSpec(name="BiliBili", geosites=("bilibili",)),
+    RuleSpec(name="Instagram", geosites=("instagram",)),
     RuleSpec(
         name="Apple",
         geosites=("apple",),

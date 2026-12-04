@@ -22,6 +22,7 @@
 | `PayPal.list` | `geo/geosite/paypal.list` | PayPal 域名 |
 | `Telegram.list` | `geo/geosite/telegram.list` + `geo/geoip/telegram.list` | 合并域名与 IPv4/IPv6 段（附 `no-resolve`） |
 | `BiliBili.list` | `geo/geosite/bilibili.list` | Bilibili 域名 |
+| `Instagram.list` | `geo/geosite/instagram.list` | Instagram 域名 |
 | `Apple.list` | `geo/geosite/apple.list` | 全量苹果域名并追加 `IP-CIDR,17.0.0.0/8,no-resolve` |
 | `China.list` | `geo/geosite/cn.list` | 中国大陆常用域名（配合 `GEOIP,CN,China` 使用） |
 | `Global.list` | `geo/geosite/geolocation-!cn.list` | 非中国大陆常见域名 |
@@ -46,6 +47,7 @@ RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Sur
 RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Rule/Auto/PayPal.list,PayPal,"update-interval=86400"
 RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Rule/Auto/Telegram.list,Telegram,"update-interval=86400"
 RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Rule/Auto/BiliBili.list,BiliBili,"update-interval=86400"
+RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Rule/Auto/Instagram.list,Instagram,"update-interval=86400"
 # > Apple
 RULE-SET,https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Rule/Auto/Apple.list,Apple,"update-interval=86400"
 # > China
