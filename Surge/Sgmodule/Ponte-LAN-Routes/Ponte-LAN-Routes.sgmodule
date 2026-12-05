@@ -1,0 +1,8 @@
+#!name=Surge Ponte 内网路由
+#!desc=仅在外出设备开启，注入 Surge Ponte 回家的内网路由（家里作为 Ponte 服务端的常驻主机请保持关闭）
+#!category = ✏️
+#!arguments=Routes:192.0.2.1/32
+#!arguments-desc=Routes: 需穿透回家的内网 IP 或网段（CIDR 格式，多个用英文逗号隔开，如 192.168.1.2/32, 192.168.1.6/32）
+
+[General]
+tun-included-routes = %INSERT% {{{Routes}}}
