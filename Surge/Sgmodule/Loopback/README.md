@@ -1,6 +1,6 @@
 # Loopback（Surge）
 
-为需要通过 `10.7.0.1` 环回访问设备本机 Apple 开发者服务的应用提供 Surge 配置，例如 Swipt。
+为需要通过 `10.7.0.1` 环回访问设备本机 Apple 开发者服务的应用提供 Surge 配置，例如 SideStore、WrapPin、Swipt。
 
 ## 安装
 
@@ -10,7 +10,12 @@
 https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Sgmodule/Loopback/Loopback.sgmodule
 ```
 
-启用模块，并确保 Surge 使用增强模式（Enhanced Mode）或网关模式（Gateway Mode）。使用本模块前请先关闭其他 VPN。
+启用模块，并确保 Surge 使用 VIF 接管流量（iOS 默认模式，或 macOS 下的增强模式 / 网关模式）。使用本模块前请先关闭其他 VPN。
+
+## 应用注解
+
+- **SideStore**：启用本模块后，可由 Surge 直接接管 `10.7.0.1` 本机回环通道，替代 `LocalDevVPN` / `WireGuard` / `StosVPN`，实现在不关闭 Surge 的情况下进行应用安装与 7 天签名续期。（首次安装仍需通过电脑生成配对文件，且刷新时设备需保持 Wi-Fi 连接。）
+- **WrapPin**：[WrapPin](https://github.com/suversal/WrapPin)（标准版）同样需要通过 `10.7.0.1` 通道访问本机开发者定位服务。启用本模块后，可在 WrapPin 的「设置 → 隧道跳转应用」中选择 **Surge**（无需切换到 `LocalDevVPN`），WrapPin 会通过 `surge:///start` 拉起 Surge 并检测设备连接；若蜂窝网络下连接检测失败，建议改用 Wi-Fi 验证。
 
 ## 配置说明
 
@@ -23,6 +28,8 @@ https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Sgmodu
 
 ## 参考
 
+- [WrapPin 仓库](https://github.com/suversal/WrapPin)
+- [WrapPin Surge iOS 配置说明](https://github.com/suversal/WrapPin/blob/main/Documentation/SurgeIntegration.zh-CN.md)
 - [Swipt 初始设置](https://swipt.io/zh-Hans/docs/setup/)
 - [Swipt LocalDevVPN 示例配置](https://swipt.io/setup/LocalDevVPN.json)
 - [Surge IP Rewrite](https://manual.nssurge.com/features/ip-rewrite.html)
