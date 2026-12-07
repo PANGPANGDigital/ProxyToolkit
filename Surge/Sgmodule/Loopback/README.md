@@ -30,6 +30,4 @@ https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Sgmodu
 
 - [WrapPin 仓库](https://github.com/suversal/WrapPin)
 - [WrapPin Surge iOS 配置说明](https://github.com/suversal/WrapPin/blob/main/Documentation/SurgeIntegration.zh-CN.md)
-- [Swipt 初始设置](https://swipt.io/zh-Hans/docs/setup/)
-- [Swipt LocalDevVPN 示例配置](https://swipt.io/setup/LocalDevVPN.json)
 - [Surge IP Rewrite](https://manual.nssurge.com/features/ip-rewrite.html)
