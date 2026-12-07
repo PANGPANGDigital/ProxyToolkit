@@ -1,6 +1,6 @@
 # Loopback（Surge）
 
-为需要通过 `10.7.0.1` 环回访问设备本机 Apple 开发者服务的应用提供 Surge 配置，例如 SideStore、WrapPin、Swipt。
+为需要通过 `10.7.0.1` 环回访问设备本机 Apple 开发者服务的应用提供 Surge 配置，例如 SideStore、WrapPin。
 
 ## 安装
 
