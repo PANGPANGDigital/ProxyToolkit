@@ -2,8 +2,8 @@
 # SOURCE: MetaCubeX/meta-rules-dat@meta (geo/geosite/geolocation-!cn.list)
 # REPO: https://github.com/PANGPANGDigital/ProxyToolkit/tree/main/Surge/Rule/Auto
 # DOMAIN: 771
-# DOMAIN-SUFFIX: 26489
-# TOTAL: 27260
+# DOMAIN-SUFFIX: 26490
+# TOTAL: 27261
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -5504,6 +5504,7 @@ DOMAIN-SUFFIX,buycheapbeatsbydreshop.com
 DOMAIN-SUFFIX,buycheapbeatsdreuk.com
 DOMAIN-SUFFIX,buydrdrebeatbox.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net
