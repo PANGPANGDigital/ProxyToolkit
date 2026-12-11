@@ -2,6 +2,8 @@
 
 为需要通过 `10.7.0.1` 环回访问设备本机 Apple 开发者服务的应用提供 Surge 配置，例如 SideStore、WrapPin。
 
+> **⚠️ 版本兼容性提示**：Surge 官方已在 **iOS 6.2.0+** 与 **macOS 6.13.0+** 中移除了 `[IP Rewrite]` 的 `reflect` 动作（配置中保留 `10.7.0.1 = reflect` 不会报错，但已不再生效）。本模块仅适用于 **Surge iOS `5.23.0` ~ `6.1.x`（`< 6.2.0`）** 及 **Surge macOS `6.10.0` ~ `6.12.x`（`< 6.13.0`）**。
+
 ## 安装
 
 在 Surge 的「模块」中添加：
@@ -24,7 +26,7 @@ https://raw.githubusercontent.com/PANGPANGDigital/ProxyToolkit/main/Surge/Sgmodu
 - 关闭 IPv6 VIF。Surge 官方开发者服务示例采用此设置；如果其他配置依赖 IPv6 VIF，启用模块期间会受影响。
 - `%INSERT%` 会保留已有的 `tun-included-routes` 条目。
 
-此功能要求支持 IP Rewrite 的 Surge 版本：iOS 5.23.0+ 或 macOS 6.10.0+。
+此功能仅适用于仍支持 `[IP Rewrite]` `reflect` 的 Surge 版本：**iOS `5.23.0` ~ `< 6.2.0`** 或 **macOS `6.10.0` ~ `< 6.13.0`**（iOS `6.2.0+` / macOS `6.13.0+` 已移除 `reflect`）。
 
 ## 参考
 
