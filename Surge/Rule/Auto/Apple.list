@@ -1,10 +1,10 @@
 # NAME: Apple
 # SOURCE: MetaCubeX/meta-rules-dat@meta (geo/geosite/apple.list)
 # REPO: https://github.com/PANGPANGDigital/ProxyToolkit/tree/main/Surge/Rule/Auto
-# DOMAIN: 251
+# DOMAIN: 253
 # DOMAIN-SUFFIX: 1420
 # IP-CIDR: 1
-# TOTAL: 1672
+# TOTAL: 1674
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
 DOMAIN,a3.mzstatic.com
@@ -15,6 +15,7 @@ DOMAIN,adcdownload.apple.com.akadns.net
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api-search-edge.apps.apple.com
 DOMAIN,amp-api-updates.apps.apple.com
@@ -195,6 +196,7 @@ DOMAIN,s2.mzstatic.com
 DOMAIN,s3.mzstatic.com
 DOMAIN,s4.mzstatic.com
 DOMAIN,s5.mzstatic.com
+DOMAIN,sandbox.itunes.apple.com
 DOMAIN,se-edge.itunes.apple.com
 DOMAIN,se2.itunes.apple.com
 DOMAIN,search.itunes.apple.com
