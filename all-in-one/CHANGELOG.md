@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.7.7] - 2026-12
+
+**Added & Fixed**
+
+- **新增协议 16：Mieru（官方 `mita`）**：支持 `x86_64` / `aarch64`，仅 TCP（端口 `1025-65535`），服务名 `vless-mieru`（支持 systemd 与 OpenRC）；提供 Clash Meta（mihomo）配置、`mierus://` 分享链接与 Clash 订阅节点；属于独立协议（无多用户、流量统计与配额）。
+- **Hysteria2 可选 Salamander 混淆**：安装时询问是否启用（默认不启用），启用后服务端、分享链接、Surge（需 Mac 6.4.3+）、Loon、Clash Meta 及各订阅均带上混淆参数（网页伪装随之失效）；已有节点不受影响。
+- **端口冲突按 TCP/UDP 区分**：Hysteria2 现可与 VLESS、Trojan 等纯 TCP 协议共用端口号，与 TUIC、Shadowsocks、SOCKS5 同端口仍会提示冲突。
+- **`Po0fw.js` 限流修复（上游 PR #16）**：先 GET 只读查询白名单再决定是否 POST 加白，遇到 HTTP 429 按 `Retry-After`（默认 10 分钟、上限 60 分钟）冷却，避免反复加白失败。
+- **新增 `sbsb-token-grabber` Surge 模块（上游 PR #17）**：同步 `scripts/sbsb-token-grabber.sgmodule` 与 `scripts/sbsb-token.js`，脚本地址已改为自用库路径。
+
 ## [3.7.6] - 2026-11
 
 **Added & Fixed**
